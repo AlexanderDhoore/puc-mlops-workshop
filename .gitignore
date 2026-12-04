@@ -1,0 +1,8 @@
+.env
+__pycache__/
+.review-slides/
+.workshop/
+data/
+state/
+.venv/
+.ipynb_checkpoints/

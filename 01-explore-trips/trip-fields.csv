@@ -1,0 +1,25 @@
+Group,Field,Meaning
+Service,hvfhs_license_num,Licensed service that supplied the record (e.g. HV0003 for Uber).
+Service,dispatching_base_num,Base that dispatched the vehicle.
+Service,originating_base_num,Base that first received the request.
+Time,request_datetime,When the passenger asked for a ride.
+Time,on_scene_datetime,"Driver arrival at pickup, reported for accessible vehicles."
+Time,pickup_datetime,"When the passenger trip began, in New York local time."
+Time,dropoff_datetime,When the passenger trip ended.
+Route,PULocationID,Numeric taxi zone where the ride started.
+Route,DOLocationID,Numeric taxi zone where the ride ended.
+Route,trip_miles,"Distance travelled with the passenger, in miles."
+Route,trip_time,"Passenger trip duration, in seconds."
+Money (USD),base_passenger_fare,"Fare before extras such as tips, taxes and tolls."
+Money (USD),tolls,Road tolls charged for this trip.
+Money (USD),bcf,Contribution collected for the Black Car Fund.
+Money (USD),sales_tax,New York State sales tax collected.
+Money (USD),congestion_surcharge,New York State congestion surcharge.
+Money (USD),airport_fee,Airport pickup or drop-off fee.
+Money (USD),tips,Recorded passenger tip.
+Money (USD),driver_pay,"Driver earnings after commission, excluding recorded tolls and tips."
+Service flags,shared_request_flag,Did the passenger agree to pooling?
+Service flags,shared_match_flag,Did another separately booked rider actually share the vehicle?
+Service flags,access_a_ride_flag,Was this trip arranged on behalf of the MTA?
+Service flags,wav_request_flag,Did the passenger request a wheelchair-accessible vehicle?
+Service flags,wav_match_flag,Was a wheelchair-accessible vehicle used?
