@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1281" height="666" viewBox="10 19 854 444" role="img" aria-labelledby="title desc">
   <title id="title">From trip records to a forecast app</title>
-  <desc id="desc">In the morning, explore Parquet files in a notebook, serve a forecast and extend its chart with VS Code Chat. In the afternoon, add a data assistant, train a neural forecast and benchmark optimized inference.</desc>
+  <desc id="desc">In the morning, explore Parquet files in a notebook, serve a forecast and extend its chart with VS Code Chat. In the afternoon, add a data assistant, detect unusual pickups and benchmark optimized inference.</desc>
   <rect x="10" y="19" width="854" height="444" fill="white"/>
   <g font-family="Arial, Helvetica, sans-serif" fill="#17282e">
     <text x="12" y="35" font-size="17" font-weight="bold" fill="#e00034">Morning</text>
@@ -79,7 +79,7 @@
       <rect x="93" y="67" width="72" height="14" rx="3" fill="#309489"/>
     </g>
     <g text-anchor="middle" font-size="22" font-weight="bold">
-      <text x="126" y="426">Add a data assistant</text><text x="418" y="426">Train a neural forecast</text><text x="732" y="426">Optimize inference</text>
+      <text x="126" y="426">Add a data assistant</text><text x="418" y="426">Find unusual pickups</text><text x="732" y="426">Optimize inference</text>
     </g>
     <g text-anchor="middle" font-size="16">
       <text x="126" y="453">Add a forecast tool</text><text x="418" y="453">Test against the baseline</text><text x="732" y="453">Benchmark ONNX Runtime</text>

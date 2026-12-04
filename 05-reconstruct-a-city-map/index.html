@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NYC pickup anomalies</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f6f3;color:#162e32;font:16px/1.45 system-ui,sans-serif}main{max-width:1180px;margin:auto;padding:2rem}h1{font-size:clamp(2rem,4vw,3rem);margin:0}h2{font-size:1.2rem}header p{margin:.4rem 0 1.4rem}.layout{display:grid;grid-template-columns:3fr 2fr;gap:1rem}article,aside{background:white;border:1px solid #c8d6d3;border-radius:12px;padding:1.2rem}svg{width:100%;height:auto;background:#edf4f5;display:block;border-radius:6px}svg path[data-zone]{cursor:pointer;stroke:white;stroke-width:.7;vector-effect:non-scaling-stroke}svg path.selected{stroke:#5f255e;stroke-width:2}label{display:block;font-weight:650;margin:.9rem 0 .25rem}select,input,button{padding:.5rem;font:inherit;max-width:100%}button{cursor:pointer}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{text-align:right;border-bottom:1px solid #dae1de;padding:.35rem}th:first-child,td:first-child{text-align:left}small{display:block;margin:.5rem 0;color:#43595a}#legend{margin-top:.65rem}i{display:inline-block;width:.8em;height:.8em;margin:0 .2em 0 .6em}#status{color:#842a45}@media(max-width:800px){main{padding:1rem}.layout{grid-template-columns:1fr}}
+</style>
+<main><header><h1>Find unusual pickup activity</h1><p>Where did New York record more or fewer pickups than expected at this hour?</p></header>
+<div class="layout"><article><label for="layer">Expected pickups from</label><select id="layer"><option value="expected">Autoencoder</option><option value="baseline">Historical median</option></select>
+<svg id="map" role="group" aria-label="Pickup deviations by taxi zone"></svg><div id="legend"></div>
+<small>Difference in pickups · recorded minus expected. Click a zone to inspect it.</small></article>
+<aside><label for="hour">New York local hour</label><input id="hour" type="datetime-local" step="3600" min="2024-11-01T00:00" max="2024-12-31T23:00" value="2024-11-22T00:00">
+<label for="zone">Inspect a zone</label><select id="zone"></select><p id="detail"></p>
+<h2>Largest deviations</h2><table><thead><tr><th>Zone</th><th>Actual</th><th>Expected</th><th>Gap</th></tr></thead><tbody id="results"></tbody></table>
+<small>Ranked by absolute gap in pickups. Busy zones can have larger swings.</small>
+<p id="status" role="status"></p></aside></div></main><script type="module" src="/map.js"></script></html>
