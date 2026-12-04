@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="340" viewBox="0 0 820 340" role="img" aria-labelledby="title description">
+<title id="title">Where does the query run?</title>
+<desc id="description">Chat exchanges messages with Qwen. Workspace tools run on your workshop LXC.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#526177" stroke-width="1.7"/></marker></defs>
+<rect width="820" height="340" rx="12" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#000">
+<text x="410" y="35" font-size="25" font-weight="700">Where does the query run?</text>
+<rect x="20" y="135" width="212" height="70" rx="10" fill="#eaf4ff" stroke="#c8d4e3"/>
+<rect x="535" y="60" width="265" height="70" rx="10" fill="#f2ebfa" stroke="#c8d4e3"/>
+<rect x="535" y="218" width="265" height="70" rx="10" fill="#e8f4ef" stroke="#c8d4e3"/>
+<g font-size="20" font-weight="700"><text x="126" y="165" fill="#2563a5">VS Code Chat</text><text x="667" y="90" fill="#744da1">VIVES Qwen server</text><text x="667" y="248" fill="#22695e">Your workshop LXC</text></g>
+<g font-size="16" fill="#526177"><text x="126" y="189">Remote SSH window</text><text x="667" y="114">Generates a response</text><text x="667" y="272">Runs DuckDB on the files</text>
+<text x="406" y="75">Prompt and context</text><text x="412" y="139">Reply or tool request</text><text x="410" y="231">Run workspace tool</text><text x="405" y="297">Tool result</text></g>
+<g fill="none" stroke="#526177" stroke-width="2" marker-end="url(#arrow)"><path d="M233 151H260V84H530"/><path d="M535 115H285V163H236"/><path d="M233 177H285V240H530"/><path d="M535 274H260V190H236"/></g>
+</g></svg>
