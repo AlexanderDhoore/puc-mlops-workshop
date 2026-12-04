@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="250" viewBox="0 0 840 250" role="img" aria-labelledby="title description">
+<title id="title">Two requests from one dashboard</title>
+<desc id="description">Both the Vue dashboard and Swagger UI call FastAPI. The history route reads hourly counts from Parquet. The forecast route turns a timestamp into calendar features and calls the trained JFK tree.</desc>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#46646b"/></marker></defs>
+<rect width="840" height="250" fill="white"/>
+<g fill="none" stroke="#46646b" stroke-width="2.5" marker-end="url(#arrow)">
+<path d="M208 68H319"/><path d="M208 174H319"/><path d="M490 68H592"/><path d="M490 174H592"/></g>
+<g font-family="Arial,sans-serif" fill="#17383b">
+<g font-weight="bold" font-size="15"><text x="12" y="23">CLIENTS</text><text x="325" y="23">FASTAPI</text><text x="600" y="23">INSIDE THE CONTAINER</text></g>
+<rect x="12" y="37" width="195" height="171" rx="8" fill="#e1eff8"/>
+<rect x="34" y="60" width="107" height="69" rx="4" fill="white" stroke="#558096"/><path d="M35 74h105" stroke="#558096"/><path d="M44 117l18-14 16 6 22-24 29 9" fill="none" stroke="#287f79" stroke-width="3"/>
+<text x="34" y="156" font-weight="bold" font-size="19">Vue.js dashboard</text><text x="34" y="184" font-size="17">or Swagger UI</text>
+<rect x="325" y="43" width="165" height="50" rx="7" fill="#daf0e8"/><rect x="325" y="149" width="165" height="50" rx="7" fill="#fbe8cf"/>
+<g font-family="monospace" font-size="17" font-weight="bold"><text x="342" y="74">GET /history</text><text x="338" y="180">POST /predict</text></g>
+<rect x="600" y="36" width="225" height="71" rx="8" fill="#edf7f3"/><rect x="600" y="137" width="225" height="77" rx="8" fill="#fff3e4"/>
+<g font-size="18" font-weight="bold"><text x="615" y="64">DuckDB + Parquet</text><text x="615" y="165">Calendar features → tree</text></g>
+<g font-size="15"><text x="615" y="88">24 recorded hourly counts</text><text x="615" y="193">One forecast for JFK</text></g>
+<text x="13" y="240" font-size="15">Both routes return JSON. Vue draws the result. Swagger UI lets you inspect the response.</text>
+</g></svg>

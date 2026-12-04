@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NYC pickup forecast</title><link rel="stylesheet" href="/style.css">
+<script defer src="/vendor/vue.global.prod.js"></script><script defer src="/app.js"></script></head>
+<body><main id="app" v-cloak>
+<header><div><h1>NYC pickup forecast</h1><p>High-volume for-hire trips · January 2024</p></div><a href="/docs">API documentation ↗</a></header>
+<section><h2>Recorded pickups</h2>
+<div class="controls"><label>Pickup zone<select v-model="zone" @change="loadHistory"><option v-for="z in zones" :value="z.id">{{ z.name }}</option></select></label>
+<label>Day in January<input type="date" min="2024-01-01" max="2024-01-31" v-model="day" @change="loadHistory"></label></div>
+<p v-if="historyError" role="alert">{{ historyError }}</p>
+<figure v-if="rows.length"><svg viewBox="0 0 744 180" role="img" :aria-label="'Recorded hourly pickups on '+day">
+<g v-for="row in rows" :key="row.hour"><rect :x="row.hour*31+2" :y="150-row.pickups/scale*133" width="25" :height="row.pickups/scale*133" :fill="row.hour===peak.hour?'#b12d47':'#237a76'"><title>{{ label(row.hour) }} · {{ row.pickups }} pickups</title></rect>
+<text v-if="row.hour%4===0 || row.hour===23" :x="row.hour*31+14" y="170" text-anchor="middle">{{ label(row.hour) }}</text></g></svg>
+<figcaption>Busiest hour <strong>{{ label(peak.hour) }}</strong> · <strong>{{ peak.pickups.toLocaleString('en-US') }}</strong> recorded pickups</figcaption></figure></section>
+<section><h2>JFK forecast</h2><p>The decision tree learned from the first three weeks of January. Choose an hour in the following week.</p>
+<form class="controls" @submit.prevent="forecast"><label>Day<input type="date" v-model="forecastDay" min="2024-01-22" max="2024-01-28" required @input="result=''"></label>
+<label>New York local hour<select v-model="hour" @change="result=''"><option v-for="h in 24" :value="h-1">{{ label(h-1) }}</option></select></label>
+<button :disabled="busy">Forecast</button></form>
+<p v-if="result" class="answer" aria-live="polite">{{ result }}</p></section>
+</main></body></html>
