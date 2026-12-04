@@ -1,0 +1,16 @@
+name: puc-assistant
+services:
+  chat:
+    build: .
+    ports:
+      - "8001:8001"
+    command: ["uvicorn", "chat:app", "--host", "0.0.0.0", "--port", "8001", "--reload"]
+    volumes:
+      - ./tools.py:/work/tools.py:ro
+      - /root/qwen-key.txt:/run/secrets/workshop-key:ro
+    networks:
+      - forecast
+networks:
+  forecast:
+    external: true
+    name: puc-forecast_default
