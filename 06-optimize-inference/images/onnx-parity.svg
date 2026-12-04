@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="226" viewBox="0 0 840 226" role="img" aria-labelledby="title desc">
+  <title id="title">Checking an ONNX export against PyTorch</title>
+  <desc id="desc">The same preprocessed batch flows through PyTorch and ONNX Runtime. Compare the two outputs against a numerical tolerance before measuring performance.</desc>
+  <rect width="840" height="226" rx="14" fill="#f3f6fa"/>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#39556c"/></marker></defs>
+  <g fill="none" stroke="#39556c" stroke-width="2.5" marker-end="url(#arrow)">
+    <path d="M209 114 H238 V60 H280"/><path d="M209 114 H238 V168 H280"/>
+    <path d="M500 60 H542 V102 H579"/><path d="M500 168 H542 V126 H579"/>
+  </g>
+  <g fill="#fff" stroke="#8499a8"><rect x="18" y="78" width="190" height="72" rx="8"/><rect x="284" y="27" width="216" height="66" rx="8"/><rect x="284" y="135" width="216" height="66" rx="8"/><rect x="583" y="78" width="238" height="72" rx="8" fill="#d8eee4"/></g>
+  <g fill="#000" font-family="system-ui, sans-serif" font-size="18" text-anchor="middle">
+    <text x="113" y="110">Reference batch</text><text x="113" y="134" font-size="14">same values, dtype, shape</text>
+    <text x="392" y="66">PyTorch · eval mode</text><text x="392" y="174">ONNX Runtime</text>
+    <text x="702" y="110">Compare predictions</text><text x="702" y="134" font-size="14">within the agreed tolerance?</text>
+  </g>
+</svg>
